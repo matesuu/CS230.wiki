@@ -47,13 +47,49 @@ Risk Analysis Table
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-9da4d722-7fff-8bea-5dc2-be83bd64cdef"><p dir="ltr" style="line-height:2.4;text-indent: 36pt;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#0e101a;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;The following ethical impact risk table shows different risks and impacts related to different stakeholders.</span></p><p dir="ltr" style="line-height:2.4;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#0e101a;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Expected Ethical Impact Risk Table</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
-Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest | Violation of Rights Risk
--- | -- | -- | -- | --
-Users(Individuals) | Low | High | Low | High
-Company | High | Low | Mid | Low
-Developers | Low | Low | Mid | Low
-Enterprise(Businesses) | Mid | Mid | High | Mid
+Risk Assessment Table
 
+<table>
+    <thead>
+        <tr>
+            <th>Stakeholder</th>
+            <th>Financial Risk</th>
+            <th>Privacy Risk</th>
+            <th>Conflicting Interest Risk</th>
+            <th>Violation of Rights Risk</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Users (Individuals)</td>
+            <td>Low</td>
+            <td>High</td>
+            <td>Low</td>
+            <td>High</td>
+        </tr>
+        <tr>
+            <td>Company</td>
+            <td>High</td>
+            <td>Low</td>
+            <td>Mid</td>
+            <td>Low</td>
+        </tr>
+        <tr>
+            <td>Developers</td>
+            <td>Low</td>
+            <td>Low</td>
+            <td>Mid</td>
+            <td>Low</td>
+        </tr>
+        <tr>
+            <td>Enterprise (Businesses)</td>
+            <td>Mid</td>
+            <td>Mid</td>
+            <td>High</td>
+            <td>Mid</td>
+        </tr>
+    </tbody>
+</table>
 </div><br /><p dir="ltr" style="line-height:2.4;text-indent: 36pt;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#0e101a;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Users(Individuals) Stakeholder: The financial risk is low because MYLogin is open-source and free for individuals, however privacy risk is high because software manages sensitive login credentials. Conflict of interests is low and violation of rights risk is high due to cases where sensitive information could possibly be accessed by someone else without users consent.</span></p><p dir="ltr" style="line-height:2.4;text-indent: 36pt;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#0e101a;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Company Stakeholder: Financial risk is high due to reputational damage if security vulnerabilities are exposed. Privacy risk is low. Violation of rights risk is low because the company does not directly store users credentials but is still responsible for making sure users store their data securely.</span></p><p dir="ltr" style="line-height:2.4;text-indent: 36pt;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#0e101a;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Developers Stakeholder: Financial risk is low because developers don&rsquo;t do anything with money related to the development process. Privacy risk is low as developers don&rsquo;t manage user&rsquo;s data.</span></p><p dir="ltr" style="line-height:2.4;text-indent: 36pt;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#0e101a;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Enterprise (Business) Stakeholder: Financial risk is medium because business pays for the enterprise version. Privacy risk is medium too because in case of a data breach, the business will be responsible for their employee's credentials. Conflict of interest is high because businesses may want to stay on top of the latest features while it may conflict with ensuring that software gets the latest security updates and patches.</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
