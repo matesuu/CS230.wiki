@@ -99,6 +99,7 @@ C.4:</span><span style="font-size:13.5pt;font-family:Arial,sans-serif;color:#252
 </html>
 
 5:References.
+
 Kloudlite, “The Role of Open Source in Modern Software Development,” Kloudlite, August, 2024[ https://kloudlite.io/blog/role-of-open-source-in-modern-software-development](https://kloudlite.io/blog/role-of-open-source-in-modern-software-development) 
 Security Today, “The Dangers of Open-Source Vulnerabilities, and What You Can Do About It”, Security Today, August, 2019
 https://securitytoday.com/Articles/2019/08/19/The-Dangers-of-OpenSource-Vulnerabilities-and-What-You-Can-Do-About-It.aspx?Page=2 
