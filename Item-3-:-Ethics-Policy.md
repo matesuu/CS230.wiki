@@ -9,15 +9,19 @@ We understand that in this modern day and age, it can be quite difficult to keep
 
 Objectives for MyLogins:
 1. Be Socially Beneficial
- MyLogins strives to protect our stakeholder’s information while respecting the client’s privacy by not storing the data to a 3rd party server but instead making it so that all data will be stored locally on the client’s system. We will continue to maintain our services and ensure that we work to benefit as many people as we can. 
+ 
+MyLogins strives to protect our stakeholder’s information while respecting the client’s privacy by not storing the data to a 3rd party server but instead making it so that all data will be stored locally on the client’s system. We will continue to maintain our services and ensure that we work to benefit as many people as we can. 
 
 2. Be built and tested for safety
+
 We will continue to apply strong security practices to better protect the information that people have entrusted to our software.  Our software, being a local storage, will be designed to keep your passwords safe and inaccessible to those who may use your device without your knowledge.
 
 3. Incorporate privacy design principles
+
 We will incorporate our privacy principles in the development of our password protecting software.  We will be transparent in how your data is stored, and develop the software with privacy safeguards in mind.
 
 4. Uphold high standards for data protection
+
 We understand that people are taking a huge risk by trusting their data to a software that isn’t created by a big name company.  We aspire to high standards for data protection as we work on making sure that MyLogins can be the software that everyone trusts to protect their information.  We will be transparent with how the software works and how data will be stored so that stakeholders can rest easy knowing that their information is safe with MyLogins.
 
 B. Board
