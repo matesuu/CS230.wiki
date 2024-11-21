@@ -3,7 +3,8 @@ Item 3 : Ethics Policy (minimum 500 words) - Lexi and Stephanie
 A. Core Items
 
 Our Principles
- We understand that in this modern day and age, it can be quite difficult to keep track of all your various passwords and log in information, but using a data storage software comes with questions that must be clearly and thoughtfully addressed.  Our principles will demonstrate our commitment to keeping you and your data safe and secure.
+ 
+We understand that in this modern day and age, it can be quite difficult to keep track of all your various passwords and log in information, but using a data storage software comes with questions that must be clearly and thoughtfully addressed.  Our principles will demonstrate our commitment to keeping you and your data safe and secure.
 
 
 Objectives for MyLogins:
