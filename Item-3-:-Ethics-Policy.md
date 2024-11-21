@@ -1,6 +1,6 @@
 Item 3 : Ethics Policy (minimum 500 words) - Lexi and Stephanie
 
-A. Core Items
+**A. Core Items**
 
 Our Principles
  
@@ -24,7 +24,7 @@ We will incorporate our privacy principles in the development of our password pr
 
 We understand that people are taking a huge risk by trusting their data to a software that isn’t created by a big name company.  We aspire to high standards for data protection as we work on making sure that MyLogins can be the software that everyone trusts to protect their information.  We will be transparent with how the software works and how data will be stored so that stakeholders can rest easy knowing that their information is safe with MyLogins.
 
-B. Board
+**B. Board**
 
 Our first member includes Julie Brill. She is currently the Chief Privacy Officer at Microsoft and has also served as commissioner of the Federal Trade Commission (FTC) [4]. Julie has extensive work in the protection of consumer privacy with the FTC, and also a background of enhancing privacy protections with Microsoft. Her background being at the intersection of cybersecurity and privacy, is directly within the sector MYLogins shall operate within. We believe that her previous experience makes her a natural fit for our ethics board. Her presence would help to ensure that ethical decisions are being made in regards to consumer rights. 
 
