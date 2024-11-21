@@ -1,4 +1,5 @@
 Item 3 : Ethics Policy (minimum 500 words) - Lexi and Stephanie
+
 A. Core Items
 
 Our Principles
